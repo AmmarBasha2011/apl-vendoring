@@ -3,7 +3,7 @@
  "package": "vendoring",
  "version": "1.0.0",
  "title": "مكتبة vendoring للغة APL",
- "description": "مكتبة vendoring للغة APL. كلمات عربية للغة APL تلف حزمة vendoring.",
+ "description": "تضمين التبعيات في المشروع بأسماء عربية: التثبيت والتحديث.",
  "entry": "vendoring_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
